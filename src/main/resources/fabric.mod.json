@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "reactive-music-additions",
+	"version": "${version}",
+	"name": "Reactive Music Additions",
+	"description": "Additions to the Reactive Music mod by CircuitLord",
+	"authors": [
+		"MuonR"
+	],
+	"contact": {
+		"homepage": "https://github.com/muon-rw/reactive-music-additions",
+		"sources": "https://github.com/muon-rw/reactive-music-additions"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/reactive-music-additions/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"dev.muon.reactivemusicadditions.ReactiveMusicAdditions"
+		]
+	},
+	"mixins": [
+		"reactive-music-additions.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"reactivemusic": "*"
+	}
+}
